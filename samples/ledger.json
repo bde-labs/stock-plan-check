@@ -1,0 +1,175 @@
+{
+  "tax_year": 2026,
+  "filing_status": "single",
+  "iso_grants": [
+    {
+      "id": "G1",
+      "grant_date": "2024-01-15",
+      "shares": 10000,
+      "strike": "10.00",
+      "grant_fmv": "10.00",
+      "vesting": [
+        {
+          "date": "2025-01-15",
+          "shares": 5000
+        },
+        {
+          "date": "2026-01-15",
+          "shares": 5000
+        }
+      ],
+      "acceleration_events": []
+    },
+    {
+      "id": "G2",
+      "grant_date": "2025-03-01",
+      "shares": 8000,
+      "strike": "12.00",
+      "grant_fmv": "12.00",
+      "vesting": [
+        {
+          "date": "2026-03-01",
+          "shares": 4000
+        },
+        {
+          "date": "2026-09-01",
+          "shares": 4000
+        }
+      ],
+      "acceleration_events": []
+    }
+  ],
+  "iso_exercises": [
+    {
+      "lot": "iso-1",
+      "grant_id": "G1",
+      "date": "2026-02-10",
+      "shares": 2000,
+      "fmv_at_exercise": "30.00",
+      "vest_or_transferable_date": "2026-02-10",
+      "fmv_at_vest_or_transferable": "30.00"
+    },
+    {
+      "lot": "iso-2",
+      "grant_id": "G1",
+      "date": "2025-02-01",
+      "shares": 1000,
+      "fmv_at_exercise": "22.00",
+      "vest_or_transferable_date": "2025-02-01",
+      "fmv_at_vest_or_transferable": "22.00"
+    },
+    {
+      "lot": "iso-3",
+      "grant_id": "G2",
+      "date": "2026-04-01",
+      "shares": 300,
+      "fmv_at_exercise": "20.00",
+      "vest_or_transferable_date": "2026-10-01",
+      "fmv_at_vest_or_transferable": "26.00"
+    },
+    {
+      "lot": "iso-4",
+      "grant_id": "G1",
+      "date": "2026-05-01",
+      "shares": 1000,
+      "fmv_at_exercise": "30.00",
+      "vest_or_transferable_date": "2026-05-01",
+      "fmv_at_vest_or_transferable": "30.00"
+    }
+  ],
+  "espp_purchases": [
+    {
+      "lot": "espp-1",
+      "offering_date": "2024-01-01",
+      "purchase_date": "2024-06-30",
+      "fmv_grant": "20.00",
+      "fmv_exercise": "30.00",
+      "price_paid": "17.00",
+      "price_as_if_grant": "17.00",
+      "shares": 100
+    },
+    {
+      "lot": "espp-2",
+      "offering_date": "2025-01-01",
+      "purchase_date": "2025-06-30",
+      "fmv_grant": "40.00",
+      "fmv_exercise": "36.00",
+      "price_paid": "34.00",
+      "price_as_if_grant": "34.00",
+      "shares": 50
+    }
+  ],
+  "sales": [
+    {
+      "lot": "iso-1",
+      "date": "2026-06-01",
+      "shares": 500,
+      "amount_realized": "14000.00",
+      "kind": "arms_length"
+    },
+    {
+      "lot": "iso-2",
+      "date": "2026-03-02",
+      "shares": 1000,
+      "amount_realized": "25000.00",
+      "kind": "arms_length"
+    },
+    {
+      "lot": "iso-4",
+      "date": "2026-11-01",
+      "shares": 1000,
+      "amount_realized": "25000.00",
+      "kind": "wash_sale"
+    },
+    {
+      "lot": "espp-1",
+      "date": "2026-07-01",
+      "shares": 100,
+      "amount_realized": "3500.00",
+      "kind": "arms_length"
+    },
+    {
+      "lot": "espp-2",
+      "date": "2026-02-01",
+      "shares": 50,
+      "amount_realized": "1500.00",
+      "kind": "arms_length"
+    }
+  ],
+  "stated": {
+    "lots": {
+      "iso-1": {
+        "qualifying": false,
+        "ordinary": "9000.00",
+        "capital": "0.00"
+      },
+      "iso-2": {
+        "qualifying": true,
+        "ordinary": "0.00",
+        "capital": "15000.00"
+      },
+      "iso-4": {
+        "qualifying": false,
+        "ordinary": "20000.00",
+        "capital": "-5000.00"
+      },
+      "espp-1": {
+        "qualifying": true,
+        "ordinary": "300.00",
+        "capital": "1500.00"
+      },
+      "espp-2": {
+        "qualifying": false,
+        "ordinary": "100.00",
+        "capital": "-300.00"
+      }
+    },
+    "iso_portion": {
+      "G1": 10000,
+      "G2": 4166
+    },
+    "amt_adjustment": "34200.00",
+    "amt_exemption": "48000.00"
+  },
+  "amti_other": "550000.00"
+}
